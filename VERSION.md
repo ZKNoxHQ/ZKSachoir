@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 (2026-12-01)
+
+- README: the reference title is the first row of the examples table.
+
 ## 0.3.0 (2026-11-30)
 
 The project becomes ZKSachoir (repository ZKNoxHQ/ZKSachoir). No change to the circuit,

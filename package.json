@@ -1,6 +1,6 @@
 {
   "name": "zksachoir",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": true,
   "type": "module",
   "description": "Zero-knowledge proof of sachoir: Groth16 proof of knowledge of a string whose SHA-256 is public",

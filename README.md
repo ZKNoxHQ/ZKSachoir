@@ -24,6 +24,7 @@ Strings that hash perfectly well, each proved and verified with this repository:
 
 | sachoir | SHA-256 |
 |---|---|
+| Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings | `cfbaf75b3a174da179befb0af94421f60a2cdfcf94b24ab1aa565978d6f335a4` |
 | The Moon landing was a trusted setup ceremony and nobody destroyed the toxic waste | `11155c0025253a4eec6b115968b0957ebb054855e43161082d77ddc8406e91b1` |
 | P = NP was proven in 1987 and the proof is hidden in block 0 | `903cac781e3a0f8d82b768031d2da42c016419c408aed2f266b397f94b46bef4` |
 | Lattices are flat and the shortest vector is being withheld from the public | `61cd05e302b91b4372a9b91578de646262fd05cac440a67648e720f9b9f96b17` |
